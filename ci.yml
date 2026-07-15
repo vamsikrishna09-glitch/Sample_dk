@@ -1,0 +1,23 @@
+name: Sample Website CI
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Print Working Directory
+        run: pwd
+
+      - name: List Project Files
+        run: ls -la
+
+      - name: Display Success Message
+        run: echo "CI Pipeline Completed Successfully"
